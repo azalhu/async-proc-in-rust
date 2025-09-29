@@ -2,5 +2,8 @@
 resolver = "2"
 
 members = [
+    "Asynchronous-Programming-in-Rust/delayserver",
+    "a-epoll",
+    "experiments",
     "intro",
 ]
